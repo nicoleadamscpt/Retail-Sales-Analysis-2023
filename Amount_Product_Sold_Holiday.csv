@@ -1,0 +1,22 @@
+HolidayName,ProductCategory,"Prior Week Quantity","Holiday Week Quantity","After Week Quantity"
+Christmas,Beauty,9,14,22
+Christmas,Clothing,7,13,9
+Christmas,Electronics,18,23,12
+Valentines,Beauty,20,8,20
+Valentines,Clothing,18,20,19
+Valentines,Electronics,13,29,32
+Easter,Beauty,9,7,10
+Easter,Clothing,22,28,12
+Easter,Electronics,6,22,9
+"Mothers Day",Beauty,15,15,13
+"Mothers Day",Clothing,16,23,17
+"Mothers Day",Electronics,22,19,33
+"Fathers Day",Beauty,14,17,19
+"Fathers Day",Clothing,17,16,23
+"Fathers Day",Electronics,19,8,26
+"Womens Day",Beauty,29,15,10
+"Womens Day",Clothing,2,29,14
+"Womens Day",Electronics,13,18,22
+"Black Friday",Beauty,5,30,10
+"Black Friday",Clothing,8,18,15
+"Black Friday",Electronics,22,13,16
