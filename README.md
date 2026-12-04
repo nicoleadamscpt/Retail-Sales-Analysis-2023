@@ -2,11 +2,12 @@
 
 ## Dashboard Preview
 
-https://github.com/user-attachments/assets/d5117fff-d6e8-448d-b504-f8fb8b5aa1e0
+https://github.com/user-attachments/assets/49c0456c-19ec-4e1e-9513-5885b4c32a58
 
 ## Business Problem
-- As the year wrapped up in 2023, A small South African business wanted to know which holidays had the best revenue due to
-  sales and which demographics produced the most revenue and which products were most popular per demographic.
+- As the year wrapped up in 2023, a small retail store
+  wanted to know which holidays had the best revenue due to
+  sales and which demographics produced the most revenue and which products were most popular per   demographic.
 
 ## Tools & Skills Used
 * **SQL:** aggregations, Case filtering, CTE's, Window Functions
