@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/49c0456c-19ec-4e1e-9513-5885b4c32a58
 
 * **Finding 6:** 
 
-* **Recommendation:** [e.g., Offer a 10% loyalty discount to month-to-month customers after their third order.]
+* **Recommendation:**
 
 ## Files in This Repository
 
